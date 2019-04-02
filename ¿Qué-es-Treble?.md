@@ -1,7 +1,7 @@
 Para Empezar:
 ===============
 
-Treble es una restructuración de Android, que sitúa el vendor (drivers y libs necesarios para hacer funcionar a un dispositivo) en una partición, aparte del sistema, permitiendo que sistemas genéricos y no adaptados específicamente, sean funcionales.
+Treble es una restructuración de Android, que sitúa el vendor (drivers y libs necesarios para hacer funcionar a un dispositivo) en una partición, aparte del sistema, permitiendo que sistemas genéricos y no adaptados específicamente, sean funcionales. Todo esto pensado para poder crear actualizaciones mucho más rápidas y seguras, ya que cualquier dispositivo compatible con Android 8.1 será con 9.0 y viceversa.
 
 ![](https://2.bp.blogspot.com/-jEWq_-Aqp0U/W-y7jqbltjI/AAAAAAAAGLI/n8SrYPJSpAQp6SQ8CDuDjIiL3UNDSBifwCLcBGAs/s1600/2.png)
 
