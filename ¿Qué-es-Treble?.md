@@ -5,7 +5,7 @@ Treble es una restructuración de Android, que sitúa el vendor (drivers y libs 
 
 ![](https://2.bp.blogspot.com/-jEWq_-Aqp0U/W-y7jqbltjI/AAAAAAAAGLI/n8SrYPJSpAQp6SQ8CDuDjIiL3UNDSBifwCLcBGAs/s1600/2.png)
 
-¿Por qué AOSGP E usar Treble?:
+¿Por qué AOSGP E usa Treble?:
 =============================
 
 Quizás te estarás preguntando porque no se optimiza y se da soporte a cada móvil por separado, en vez de crear sistemas genéricos para muchos dispositivos, en parte, no es lo mismo usar algo diseñado para ello, que algo genérico.
