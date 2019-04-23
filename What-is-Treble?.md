@@ -12,4 +12,4 @@ Why use Treble in AOSGP E?:
 
 Maybe you are asking why it is not optimized for each mobile which is supported, instead of creating generic systems for many devices, because it is not the same to use something designed for it, that something generic.
 This is so, but we can not meet global desire with big support for a variety of devices, so the more they use it better.
-In addition, we use important Android tools (and others created by us) like use of overlays (layers inside Android) for simulate specific configurations, or add proprietary applications of manufacturers. We also use [tweaks in kernel] (https://github.com/aosgpe/vendor_aosgp/tree/android-9.0.0/prebuilt/common/etc/init.d) with which we can improve and optimize AOSGP E
+In addition, we use important Android tools (and others created by us) like use of overlays (layers inside Android) for simulate specific configurations, or add proprietary applications of manufacturers. We also use [tweaks in kernel](https://github.com/aosgpe/vendor_aosgp/tree/android-9.0.0/prebuilt/common/etc/init.d) with which we can improve and optimize AOSGP E
